@@ -1,0 +1,6 @@
+REPO_NAME=KantoCollectAccountingTestFramework
+REPO_URL=https://github.com/seanjohnzon/KantoCollectAccountingTestFramework.git
+DESCRIPTION=Test Framework for KantoCollect Accounting - DO NOT PUSH TO MAIN REPO
+
+# This file exists to prevent confusion between repos.
+# If you see this file, you are in the TEST FRAMEWORK repo, not the main app.
